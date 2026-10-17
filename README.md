@@ -1,6 +1,4 @@
 # SPI_IMPLEMENTATION
-
-## What is SPI?
  
 SPI (Serial Peripheral Interface) is a **synchronous** serial bus. The master generates a clock (`SCLK`) and both sides move data on its edges, so there is **no baud rate to agree on beforehand**, unlike UART, where both sides must be configured to the same speed in advance.
 
