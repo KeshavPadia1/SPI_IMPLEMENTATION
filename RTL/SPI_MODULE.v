@@ -1,4 +1,4 @@
-module t2a_spi
+module SPI_MODULE
 #(
     parameter CPOL             = 1'b0,
     parameter CPHA             = 1'b0,
